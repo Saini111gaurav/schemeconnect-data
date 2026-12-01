@@ -2,7 +2,7 @@
    "schemeCount" : 135,
    "schemes" : [
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
          "id" : "central-sector-prime-minister-s-scholarship-scheme-for-wards-of-states-uts-police-personnel-martyred-during-terror-naxal-attacks-merit-based-scheme",
@@ -15,7 +15,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
          "id" : "central-sector-prime-minister-s-scholarship-scheme-for-central-armed-police-forces-and-assam-rifles-merit-based-scheme",
@@ -28,7 +28,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
          "id" : "central-sector-aicte-swanath-scholarship-scheme-technical-degree-welfare-based-scheme",
@@ -41,7 +41,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-10-22",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf",
          "id" : "central-sector-pm-usp-special-scholarship-scheme-for-jammu-kashmir-and-ladakh-merit-based-scheme",
@@ -54,7 +54,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
          "id" : "central-sector-aicte-pragati-scholarship-scheme-for-girl-students-technical-degree-merit-based-scheme",
@@ -67,7 +67,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
          "id" : "central-sector-aicte-pragati-scholarship-scheme-for-girl-students-technical-diploma-merit-based-scheme",
@@ -80,7 +80,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
          "id" : "central-sector-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-diploma-welfare-based-scheme",
@@ -93,7 +93,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
          "id" : "central-sector-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-degree-welfare-based-scheme",
@@ -106,7 +106,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3038_G.pdf",
          "id" : "central-sector-aicte-swanath-scholarship-scheme-technical-diploma-welfare-based-scheme",
@@ -119,7 +119,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-09-16",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN UDAY_2324.pdf",
          "id" : "central-sector-ishan-uday-special-scholarship-scheme-for-ner-merit-based-scheme",
@@ -132,7 +132,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-09-16",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
          "id" : "central-sector-national-scholarship-for-post-graduate-studies-merit-based-scheme",
@@ -145,7 +145,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
          "id" : "central-sector-financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric-welfare-based-scheme",
@@ -155,7 +155,7 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "unknown"
+         "status" : "open"
       },
       {
          "applicationClose" : null,
@@ -171,7 +171,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-10-22",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/3061_G.pdf",
          "id" : "central-sector-pm-yasasvi-central-sector-scheme-of-top-class-education-in-schools-for-obc-ebc-and-dnt-students-merit-based-scheme",
@@ -181,10 +181,10 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
          "id" : "central-sector-pm-yasasvi-central-sector-scheme-of-top-class-education-in-college-for-obc-ebc-and-dnt-students-merit-based-scheme",
@@ -197,7 +197,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : null,
          "id" : "central-sector-national-renewable-energy-fellowship-scheme-merit-based-scheme",
@@ -210,7 +210,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
          "id" : "central-sector-stipend-scheme-for-under-graduate-and-post-graduate-studies-in-indian-statistical-institute-kolkata-merit-based-scheme",
@@ -223,7 +223,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
          "id" : "central-sector-icar-national-talent-scholarship-nts-ug-merit-based-scheme",
@@ -236,7 +236,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
          "id" : "central-sector-icar-post-graduate-scholarship-pgs-merit-based-scheme",
@@ -249,7 +249,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
          "id" : "central-sector-icar-national-talent-scholarship-nts-pg-merit-based-scheme",
@@ -262,7 +262,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
          "id" : "central-sector-icar-junior-research-fellowships-jrf-and-senior-research-fellowships-srf-merit-based-scheme",
@@ -275,7 +275,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
          "id" : "central-sector-central-sector-scholarship-of-top-class-education-for-sc-students-merit-based-scheme",
@@ -288,12 +288,25 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-08-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf",
          "id" : "central-sector-free-coaching-for-scs-obcs-and-beneficiaries-of-pm-cares-children-scheme-welfare-based-scheme",
          "ministry" : "Department of Social Justice & Empowerment",
          "name" : "Free Coaching For Scs OBCs And Beneficiaries Of PM Cares Children Scheme (Welfare Based Scheme)",
+         "officialDomain" : "scholarships.gov.in",
+         "renewalWindow" : false,
+         "schemeType" : "central_sector",
+         "states" : null,
+         "status" : "open"
+      },
+      {
+         "applicationClose" : "2026-12-31",
+         "applicationOpen" : "2026-06-01",
+         "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+         "id" : "central-sector-scholarship-for-top-class-education-for-students-with-disabilities-welfare-based-scheme",
+         "ministry" : "Department of Empowerment of Persons with Disabilities",
+         "name" : "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
          "officialDomain" : "scholarships.gov.in",
          "renewalWindow" : false,
          "schemeType" : "central_sector",
@@ -314,25 +327,12 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-07-25",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
          "id" : "central-sector-post-matric-scholarship-for-students-with-disabilities-welfare-based-scheme",
          "ministry" : "Department of Empowerment of Persons with Disabilities",
          "name" : "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
-         "officialDomain" : "scholarships.gov.in",
-         "renewalWindow" : false,
-         "schemeType" : "central_sector",
-         "states" : null,
-         "status" : "open"
-      },
-      {
-         "applicationClose" : "2026-11-30",
-         "applicationOpen" : "2026-06-01",
-         "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
-         "id" : "central-sector-scholarship-for-top-class-education-for-students-with-disabilities-welfare-based-scheme",
-         "ministry" : "Department of Empowerment of Persons with Disabilities",
-         "name" : "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
          "officialDomain" : "scholarships.gov.in",
          "renewalWindow" : false,
          "schemeType" : "central_sector",
@@ -353,7 +353,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
          "id" : "central-sector-pm-usp-central-sector-scheme-of-scholarship-for-college-and-university-students-csss-merit-based-scheme",
@@ -366,7 +366,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf",
          "id" : "central-sector-national-fellowship-and-scholarship-for-higher-education-of-st-students-scholarship-formally-top-class-education-for-schedule-tribe-students-merit-based-scheme",
@@ -379,7 +379,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-07-15",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
          "id" : "central-sector-financial-support-to-the-students-of-ner-for-higher-professional-courses-nec-merit-scholarship-merit-based-scheme",
@@ -392,7 +392,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
          "id" : "central-sector-prime-minister-s-scholarship-scheme-for-ministry-of-railways-merit-based-scheme",
@@ -495,7 +495,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-08-21",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/EDUGuidelinesAnnex1.pdf",
          "id" : "centrally-sponsored-umbrella-scheme-for-education-of-st-students-pre-matric-scholarship-class-ix-x-for-st-students-arunachal-pradesh-welfare-based-scheme",
@@ -507,7 +507,7 @@
          "states" : [
             "Arunachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : null,
@@ -615,7 +615,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-08",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-scheme-for-transgender-students-chandigarh-welfare-based-scheme",
@@ -627,10 +627,10 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/chandigarh/Post Matric SC Chandigarh guidelines.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-sc-chandigarh-welfare-based-scheme",
@@ -642,10 +642,10 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/chandigarh/Post Matric OBC Chandgiarh Guidelines.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-scheme-for-obc-ebc-and-dnt-students-chandigarh-welfare-based-scheme",
@@ -657,10 +657,10 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/chandigarh/Pre_matric_OBC_ebc_dnt_202324.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-dnt-students-class-ix-and-x-chandigarh-welfare-based-scheme",
@@ -672,7 +672,7 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-15",
@@ -765,7 +765,7 @@
          "status" : "not_yet_opened"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Goa/Goa_3004_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-post-matric-scholarship-for-st-students-goa-welfare-based-scheme",
@@ -777,7 +777,7 @@
          "states" : [
             "Goa"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : null,
@@ -795,7 +795,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-08-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Goa/Pre_Matric_Scholarship_guidelinesSC.pdf",
          "id" : "centrally-sponsored-prematric-scholarship-for-sc-students-studying-in-classes-ix-and-x-goa-welfare-based-scheme",
@@ -807,10 +807,10 @@
          "states" : [
             "Goa"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-08-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Goa/PMS_for_SCs_Scheme_Guidelines.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-for-sc-goa-welfare-based-scheme",
@@ -822,7 +822,7 @@
          "states" : [
             "Goa"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-31",
@@ -855,7 +855,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally sponsored scheme of pre matric scholarship scheme for Other backward classes  students.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-and-dnt-students-class-ix-and-x-himachal-pradesh-welfare-based-scheme",
@@ -867,10 +867,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme  of Post Matric Scholarship Scheme for SC Students_scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-sc-students-himachal-pradesh-welfare-based-scheme",
@@ -882,10 +882,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Dr. Ambedkar Post Matric  Scholarship Scheme for Economically Backward Classes.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-for-obc-ebc-and-dnt-students-himachal-pradesh-welfare-based-scheme",
@@ -897,10 +897,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme  of Post Matric Scholarship Scheme for ST Students_scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-st-students-himachal-pradesh-welfare-based-scheme",
@@ -912,10 +912,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme of Pre Matric Scholarship Scheme for SC Students.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-pre-matric-scholarship-scheme-for-sc-students-himachal-pradesh-welfare-based-scheme",
@@ -927,10 +927,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme of Pre Matric Scholarship Scheme for ST Scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-pre-matric-scholarship-scheme-for-st-students-himachal-pradesh-welfare-based-scheme",
@@ -942,10 +942,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-sc-students-of-parents-or-guardians-engaged-in-unclean-occupation-class-1-10-himachal-pradesh-welfare-based-scheme",
@@ -957,7 +957,7 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -1050,7 +1050,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-09-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ladakh/ladakh_3023_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-post-matric-scholarship-for-st-students-ladakh-welfare-based-scheme",
@@ -1062,10 +1062,10 @@
          "states" : [
             "Ladakh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-09-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ladakh/ladakh_3022_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-pre-matric-scholarship-for-st-students-classes-ix-and-x-ladakh-welfare-based-scheme",
@@ -1077,7 +1077,7 @@
          "states" : [
             "Ladakh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-31",
@@ -1290,7 +1290,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-10-15",
          "guidelinesUrl" : null,
          "id" : "centrally-sponsored-pre-matric-scholarship-scheme-for-st-students-nagaland-welfare-based-scheme",
@@ -1302,7 +1302,7 @@
          "states" : [
             "Nagaland"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : null,
@@ -1320,7 +1320,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-23",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/Pudu_3005_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-pre-matric-scholarship-for-sc-students-class-ix-x-puducherry-welfare-based-scheme",
@@ -1350,7 +1350,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-23",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/Pudu_3006_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-post-matric-scholarship-for-sc-students-puducherry-welfare-based-scheme",
@@ -1710,8 +1710,8 @@
          "status" : "open"
       },
       {
-         "applicationClose" : null,
-         "applicationOpen" : null,
+         "applicationClose" : "2027-01-31",
+         "applicationOpen" : "2026-12-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Tripura/tripure_EBC_Guideline.PDF",
          "id" : "centrally-sponsored-dr-ambedkar-post-matric-scholarship-for-economically-backward-classes-ebc-tripura-welfare-based-scheme",
          "ministry" : null,
@@ -1722,10 +1722,10 @@
          "states" : [
             "Tripura"
          ],
-         "status" : "not_yet_opened"
+         "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Tripura/Pre-Matric(CSS)-Revised-guidelines-tripura.pdf",
          "id" : "centrally-sponsored-umbrella-scheme-for-education-of-st-students-pre-matric-scholarship-class-ix-x-for-st-students-tripura-welfare-based-scheme",
@@ -1737,7 +1737,7 @@
          "states" : [
             "Tripura"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-10",
@@ -1785,7 +1785,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-08-15",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Tripura/Post-Matric(CSS)-Revised-guidelines-tripura.pdf",
          "id" : "centrally-sponsored-umbrella-scheme-for-education-of-st-childern-post-matric-scholarship-pms-for-st-students-tripura-welfare-based-scheme",
@@ -1797,7 +1797,7 @@
          "states" : [
             "Tripura"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -1830,7 +1830,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-for-sc-students-uttarakhand-welfare-based-scheme",
@@ -1842,10 +1842,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-for-st-students-uttarakhand-welfare-based-scheme",
@@ -1857,10 +1857,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/UK_PRE_GUIDELINE.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-sc-students-center-sector-uttarakhand-welfare-based-scheme",
@@ -1872,10 +1872,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/UK_PRE_GUIDELINE.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-st-students-center-sector-uttarakhand-welfare-based-scheme",
@@ -1887,10 +1887,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholraship-scheme-for-obc-ebc-and-dnt-uttarakhand-welfare-based-scheme",
@@ -1902,10 +1902,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-11-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/PRE_MATRIC_OBC_EBC_GUIDELINES-Social Welfare Uttarakhand_3082.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-and-dnt-uttarakhand-welfare-based-scheme",
@@ -1917,7 +1917,7 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : null,
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Mon Nov 30 13:44:43 2026 UTC",
+   "scrapedAt" : "Tue Dec  1 21:09:20 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
