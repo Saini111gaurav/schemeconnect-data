@@ -630,7 +630,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/chandigarh/Post Matric SC Chandigarh guidelines.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-sc-chandigarh-welfare-based-scheme",
@@ -642,10 +642,10 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/chandigarh/Post Matric OBC Chandgiarh Guidelines.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-scheme-for-obc-ebc-and-dnt-students-chandigarh-welfare-based-scheme",
@@ -657,7 +657,7 @@
          "states" : [
             "Chandigarh"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
          "applicationClose" : null,
@@ -1830,7 +1830,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-for-sc-students-uttarakhand-welfare-based-scheme",
@@ -1842,10 +1842,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-for-st-students-uttarakhand-welfare-based-scheme",
@@ -1857,10 +1857,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/UK_PRE_GUIDELINE.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-sc-students-center-sector-uttarakhand-welfare-based-scheme",
@@ -1872,10 +1872,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/UK_PRE_GUIDELINE.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-st-students-center-sector-uttarakhand-welfare-based-scheme",
@@ -1887,10 +1887,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Help_manual.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholraship-scheme-for-obc-ebc-and-dnt-uttarakhand-welfare-based-scheme",
@@ -1902,10 +1902,10 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-02",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/PRE_MATRIC_OBC_EBC_GUIDELINES-Social Welfare Uttarakhand_3082.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-and-dnt-uttarakhand-welfare-based-scheme",
@@ -1917,7 +1917,7 @@
          "states" : [
             "Uttarakhand"
          ],
-         "status" : "unknown"
+         "status" : "open"
       },
       {
          "applicationClose" : null,
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Thu Dec  3 02:21:47 2026 UTC",
+   "scrapedAt" : "Fri Dec  4 04:19:32 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
