@@ -1335,7 +1335,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-15",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-07-15",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/Pudu_3013_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-post-matric-scholarship-to-obc-studetnts-puducherry-welfare-based-scheme",
@@ -1380,7 +1380,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-15",
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-07-15",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/pre_matric_obc.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-pre-matric-scholarship-to-obc-studetnts-class-i-to-class-v-puducherry-welfare-based-scheme",
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Wed Dec  9 16:47:50 2026 UTC",
+   "scrapedAt" : "Thu Dec 10 18:16:01 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
