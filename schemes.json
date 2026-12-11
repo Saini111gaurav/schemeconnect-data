@@ -171,7 +171,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-10-22",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/3061_G.pdf",
          "id" : "central-sector-pm-yasasvi-central-sector-scheme-of-top-class-education-in-schools-for-obc-ebc-and-dnt-students-merit-based-scheme",
@@ -181,10 +181,10 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "unknown"
+         "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-31",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
          "id" : "central-sector-pm-yasasvi-central-sector-scheme-of-top-class-education-in-college-for-obc-ebc-and-dnt-students-merit-based-scheme",
@@ -194,7 +194,7 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -275,7 +275,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-31",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
          "id" : "central-sector-central-sector-scholarship-of-top-class-education-for-sc-students-merit-based-scheme",
@@ -285,7 +285,7 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -340,7 +340,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : null,
+         "applicationClose" : "2026-12-31",
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/NMMSSGuidelines.pdf",
          "id" : "central-sector-national-means-cum-merit-scholarship-merit-based-scheme",
@@ -350,7 +350,7 @@
          "renewalWindow" : false,
          "schemeType" : "central_sector",
          "states" : null,
-         "status" : "unknown"
+         "status" : "open"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Thu Dec 10 18:16:01 2026 UTC",
+   "scrapedAt" : "Fri Dec 11 19:38:06 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
