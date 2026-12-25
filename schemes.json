@@ -855,7 +855,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally sponsored scheme of pre matric scholarship scheme for Other backward classes  students.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-and-dnt-students-class-ix-and-x-himachal-pradesh-welfare-based-scheme",
@@ -867,10 +867,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme  of Post Matric Scholarship Scheme for SC Students_scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-sc-students-himachal-pradesh-welfare-based-scheme",
@@ -882,10 +882,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Dr. Ambedkar Post Matric  Scholarship Scheme for Economically Backward Classes.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-for-obc-ebc-and-dnt-students-himachal-pradesh-welfare-based-scheme",
@@ -897,10 +897,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme  of Post Matric Scholarship Scheme for ST Students_scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-post-matric-scholarship-scheme-for-st-students-himachal-pradesh-welfare-based-scheme",
@@ -912,10 +912,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme of Pre Matric Scholarship Scheme for SC Students.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-pre-matric-scholarship-scheme-for-sc-students-himachal-pradesh-welfare-based-scheme",
@@ -927,10 +927,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally Sponsored Scheme of Pre Matric Scholarship Scheme for ST Scheme.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-pre-matric-scholarship-scheme-for-st-students-himachal-pradesh-welfare-based-scheme",
@@ -942,10 +942,10 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-04",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-for-sc-students-of-parents-or-guardians-engaged-in-unclean-occupation-class-1-10-himachal-pradesh-welfare-based-scheme",
@@ -957,7 +957,7 @@
          "states" : [
             "Himachal Pradesh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2026-12-31",
@@ -1440,7 +1440,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-to-the-children-of-those-engaged-in-occupations-involving-cleaning-and-prone-to-health-hazards-punjab-welfare-based-scheme",
@@ -1452,10 +1452,10 @@
          "states" : [
             "Punjab"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-pre-matric-scholarship-for-sc-students-class-ix-x-punjab-welfare-based-scheme",
@@ -1467,10 +1467,10 @@
          "states" : [
             "Punjab"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-24",
+         "applicationClose" : null,
          "applicationOpen" : "2026-06-01",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_of_OBC_EBC_and_DNT_3085.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-ebc-dnt-punjab-welfare-based-scheme",
@@ -1482,7 +1482,7 @@
          "states" : [
             "Punjab"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : null,
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Thu Dec 24 10:26:11 2026 UTC",
+   "scrapedAt" : "Fri Dec 25 10:37:35 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
