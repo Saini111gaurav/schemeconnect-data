@@ -1050,7 +1050,7 @@
          "status" : "open"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-09-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ladakh/ladakh_3023_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-post-matric-scholarship-for-st-students-ladakh-welfare-based-scheme",
@@ -1062,10 +1062,10 @@
          "states" : [
             "Ladakh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-09-03",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/ladakh/ladakh_3022_G.pdf",
          "id" : "centrally-sponsored-centrally-sponsored-scheme-of-pre-matric-scholarship-for-st-students-classes-ix-and-x-ladakh-welfare-based-scheme",
@@ -1077,7 +1077,7 @@
          "states" : [
             "Ladakh"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-31",
@@ -1590,7 +1590,7 @@
          "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Dadra/Dadra_2072_G.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-obc-students-class-ix-and-x-dnhdd-welfare-based-scheme",
@@ -1602,10 +1602,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/dadra_ST guideline.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-to-st-students-dnhdd-welfare-based-scheme",
@@ -1617,10 +1617,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Dadra/Dadra_2073_G.pdf",
          "id" : "centrally-sponsored-pre-matric-scholarship-to-sc-students-dnhdd-welfare-based-scheme",
@@ -1632,10 +1632,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-pre-matric-scholarship-scheme-for-ebc-students-class-ix-and-x-dnhdd-welfare-based-scheme",
@@ -1647,10 +1647,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Dadra/Dadra_3015_G.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-to-sc-students-dnhdd-welfare-based-scheme",
@@ -1662,10 +1662,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Dadra/Dadra_3011_G.pdf",
          "id" : "centrally-sponsored-post-matric-scholarship-to-st-students-dnhdd-welfare-based-scheme",
@@ -1677,10 +1677,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/Dadra/Dadra_3014_G.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-scheme-for-obc-students-dnhdd-welfare-based-scheme",
@@ -1692,10 +1692,10 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
-         "applicationClose" : "2026-12-30",
+         "applicationClose" : null,
          "applicationOpen" : "2026-07-29",
          "guidelinesUrl" : "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf",
          "id" : "centrally-sponsored-pm-yasasvi-post-matric-scholarship-scheme-for-ebc-students-dnhdd-welfare-based-scheme",
@@ -1707,7 +1707,7 @@
          "states" : [
             "The Dadra Nagar Haveli and Daman and Diu"
          ],
-         "status" : "open"
+         "status" : "unknown"
       },
       {
          "applicationClose" : "2027-01-31",
@@ -1966,6 +1966,6 @@
       }
    ],
    "scope" : "Central Sector + Centrally Sponsored schemes only (State Schemes excluded - out of pilot scope)",
-   "scrapedAt" : "Wed Dec 30 10:47:54 2026 UTC",
+   "scrapedAt" : "Thu Dec 31 10:59:35 2026 UTC",
    "source" : "https://scholarships.gov.in/All-Scholarships"
 }
